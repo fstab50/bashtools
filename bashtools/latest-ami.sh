@@ -12,8 +12,8 @@ REGION="$3"                                         # optional
 
 declare -A LATEST
 
-source $pkg_path/std_functions.sh
-source $pkg_path/colors.sh
+source $pkg_path/core/std_functions.sh
+source $pkg_path/core/colors.sh
 
 
 function array2json(){
