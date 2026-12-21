@@ -124,7 +124,7 @@ if root_permissions_bool && { [ "$os_family" = "Ubuntu" ] || [ "$os_family" = "M
 else
     std_warn "This command requires root or sudo access to root privileges.\n
         \n\t\tRe-run as root or execute with sudo:
-            \n\t\t\t$ sudo  $pkg  <parameters>"
+            \n\t\t\t$ sudo sh ${a_orange}$pkg${reset} <parameters>"
         printf -- "\n\n"
     exit 1
 fi
